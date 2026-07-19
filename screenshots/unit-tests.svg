@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300">
+  <rect width="960" height="300" rx="12" fill="#111827"/>
+  <circle cx="25" cy="24" r="6" fill="#ef4444"/><circle cx="45" cy="24" r="6" fill="#f59e0b"/><circle cx="65" cy="24" r="6" fill="#22c55e"/>
+  <g fill="#d1d5db" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17">
+    <text x="24" y="65">$ python3 -m unittest discover -v</text>
+    <text x="24" y="102">test_all_current_habits_returns_new_list ... ok</text>
+    <text x="24" y="130">test_daily_streak_ignores_duplicate_events ... ok</text>
+    <text x="24" y="158">test_weekly_streak_groups_by_calendar_week ... ok</text>
+    <text x="24" y="186">test_edit_habit_persists_changes_and_keeps_history ... ok</text>
+    <text x="24" y="214">test_fixture_has_five_habits_and_four_weeks ... ok</text>
+    <text x="24" y="252">Ran 15 tests in 0.181s</text>
+    <text x="24" y="280" fill="#4ade80">OK</text>
+  </g>
+</svg>
