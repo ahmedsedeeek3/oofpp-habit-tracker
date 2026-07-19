@@ -75,6 +75,8 @@ def run_menu(service: HabitService) -> None:
 
 
 def main() -> None:
+    """Initialize the selected database and start the interactive CLI."""
+
     parser = argparse.ArgumentParser(description="Offline Python habit tracker")
     parser.add_argument(
         "--database",
